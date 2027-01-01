@@ -1,6 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:0e1117,60:3a2a05,100:ffb81c&height=200&section=header&text=Qasim%20Mustafa&fontSize=54&fontColor=ffffff&fontAlign=38&fontAlignY=42&desc=AI%20engineer%20in%20training%20%C2%B7%20I%20build%20models%20you%20can%20try%20in%20a%20browser&descSize=17&descAlign=40&descAlignY=64&rotate=-4" width="100%" alt="Qasim Mustafa"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e1117,55:2b1f04,100:ffb81c&height=180&section=header&text=Qasim%20Mustafa&fontSize=56&fontColor=ffffff&fontAlignY=42&desc=AI%20engineer%20in%20training%20%C2%B7%20I%20build%20models%20you%20can%20try%20in%20a%20browser&descSize=18&descAlignY=68&animation=fadeIn" width="100%" alt="Qasim Mustafa"/>
 </p>
 
 <p align="center">
@@ -135,5 +135,5 @@ algorithm written from scratch, a test suite, an honest benchmark and a live dem
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:ffb81c,40:3a2a05,100:0e1117&height=110&section=footer&reversal=true" width="100%" alt=""/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ffb81c,45:2b1f04,100:0e1117&height=60&section=footer" width="100%" alt=""/>
 </p>
