@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/qasim-mustafa-992957343/"><img src="https://img.shields.io/badge/LinkedIn-Qasim%20Mustafa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <img src="https://img.shields.io/badge/Based%20in-Islamabad%2C%20Pakistan-0e1117?style=for-the-badge&logo=googlemaps&logoColor=ffb81c" alt="Islamabad"/>
   <img src="https://img.shields.io/badge/Open%20to-AI%2FML%20internships-ffb81c?style=for-the-badge&logo=rocket&logoColor=0e1117" alt="Open to internships"/>
   <img src="https://komarev.com/ghpvc/?username=qas76immustafs-spec&label=visitors&color=ffb81c&style=for-the-badge" alt="Profile views"/>
@@ -131,7 +132,8 @@ algorithm written from scratch, a test suite, an honest benchmark and a live dem
 
 <p align="center">
   <b>Let's build something.</b> I'm looking for AI/ML internships and open-source collaborations in
-  reinforcement learning, Urdu NLP and AI for healthcare.
+  reinforcement learning, Urdu NLP and AI for healthcare.<br/>
+  <a href="https://www.linkedin.com/in/qasim-mustafa-992957343/">Connect on LinkedIn</a>
 </p>
 
 <p align="center">
