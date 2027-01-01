@@ -107,8 +107,8 @@ algorithm written from scratch, a test suite, an honest benchmark and a live dem
 ### 📊 Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=qas76immustafs-spec&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0e1117&title_color=ffb81c&icon_color=ffb81c&text_color=c9d1d9&ring_color=ffb81c" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=qas76immustafs-spec&layout=compact&langs_count=8&hide_border=true&bg_color=0e1117&title_color=ffb81c&text_color=c9d1d9" alt="Top languages"/>
+  <img height="170" src="profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats"/>
+  <img height="170" src="profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Languages by commit"/>
 </p>
 
 <p align="center">

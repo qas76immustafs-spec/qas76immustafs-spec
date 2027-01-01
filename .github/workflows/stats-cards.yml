@@ -1,0 +1,26 @@
+name: generate stats cards
+
+on:
+  schedule:
+    - cron: "43 1 * * *"   # daily
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["README.md", ".github/workflows/stats-cards.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          BRANCH_NAME: "main"
+          UTC_OFFSET: 5
+          THEME: "github_dark"
