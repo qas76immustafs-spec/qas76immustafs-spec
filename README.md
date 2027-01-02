@@ -65,7 +65,7 @@ algorithm written from scratch, a test suite, an honest benchmark and a live dem
 | # | Project | Area | Status |
 |---|---|---|---|
 | 1 | [**Self-Driving RL**](https://github.com/qas76immustafs-spec/self-driving-rl): PPO agent races procedurally generated tracks | Reinforcement learning | ✅ [live](https://qas76immustafs-spec.github.io/self-driving-rl/) |
-| 2 | **AlphaZero Connect Four**: MCTS + residual network trained by self-play | RL · search | 🔨 building |
+| 2 | [**AlphaZero Connect Four**](https://github.com/qas76immustafs-spec/alphazero-connect4): MCTS + residual network trained by self-play, beats depth-6 minimax 7–1–2 | RL · search | ✅ [play it](https://qas76immustafs-spec.github.io/alphazero-connect4/) |
 | 3 | **Ghalib-GPT**: a GPT written from scratch, trained on classical Urdu ghazals | NLP · generative | 🔨 building |
 | 4 | **Traffic Signal RL**: deep RL traffic lights for a simulated Islamabad junction | Applied RL | 🔨 building |
 | 5 | **Diffusion from Scratch**: DDPM with classifier-free guidance | Generative vision | 🔨 building |
